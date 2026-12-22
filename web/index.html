@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veritas-MAS 案证圆桌</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path fill="currentColor" d="M1 6h10l11 22L33 6h10L22 43z"/><path fill="#bc904b" d="M16 6h12l-6 13z"/></svg>Veritas<span>MAS</span></div>
+  <strong>案证协作工作台</strong>
+  <span id="connection">正在连接本机</span>
+  <select id="language" aria-label="Language / 语言"><option value="en">English</option><option value="zh">中文</option></select>
+  <button id="theme" aria-label="切换明暗" title="切换明暗">◐</button>
+  <button id="guide">使用说明</button>
+</header>
+<main>
+<aside class="panel intake">
+  <div class="row"><h2>案件材料</h2><button id="fresh">＋ 新建</button></div>
+  <fieldset id="fields">
+    <label for="demoCase">虚构教学案例</label>
+    <select id="demoCase"><option value="">自备材料</option></select>
+    <label for="title">案件名称</label><input id="title" maxlength="256" placeholder="填写名称">
+    <label for="testimony">当事人陈述 <small>中 / EN</small></label>
+    <small id="sourceNote">原始材料与引文保留原语言；语言选择仅改变界面和分析说明。</small>
+    <textarea id="testimony" rows="3" placeholder="粘贴陈述，或上传文件并指定为陈述"></textarea>
+    <details id="background"><summary>背景与前文</summary><textarea id="context" rows="3" aria-label="背景与前文"></textarea></details>
+    <div class="row"><label for="files">附加材料</label><button id="attach">＋ 上传文件</button></div>
+    <input id="files" type="file" multiple hidden accept=".txt,.md,.csv,.json,.docx,.pdf,.mp4,.mov,.webm,.wav,.mp3,.m4a">
+    <div id="fileList"></div>
+    <label for="mode">核查路径</label>
+    <select id="mode"><option value="auto">自动选择 · 根据卷宗情况</option><option value="limited_info">路线一 · 仅内部材料</option><option value="full_dossier">路线一 + 二 · 联合核查</option></select>
+    <details id="options"><summary>运行设置</summary>
+      <label><input id="gate" type="checkbox">有限信息模式启用 [30, 70] 门控</label>
+      <div id="provider" hidden>
+        <label><input type="checkbox" id="online">向所选模型发送材料</label>
+        <input id="endpoint" type="url" placeholder="Base URL" autocomplete="off">
+        <input id="model" placeholder="Model" autocomplete="off">
+        <input id="key" type="password" placeholder="API Key（可选）" autocomplete="off">
+        <select id="style" aria-label="模型协议"><option>auto</option><option>chat</option><option>responses</option></select>
+      </div>
+      <p id="caps"></p>
+    </details>
+  </fieldset>
+  <p id="notice" role="alert"></p>
+  <button id="start" class="primary" disabled>开始协作核查 <span>→</span></button>
+  <button id="preview">预览分段与卷宗</button>
+</aside>
+<div class="desk">
+  <section class="panel work">
+    <div class="heading row"><div><div class="kicker" id="route">圆桌协作 · ROUND TABLE</div><h1 id="caseTitle">案证圆桌</h1></div><button id="auditToggle">审计详情 ↗</button></div>
+    <div class="process">
+      <div class="theater">
+        <div id="roundtable">
+          <svg id="lines" viewBox="0 0 500 400" preserveAspectRatio="none" aria-hidden="true">
+            <ellipse cx="250" cy="200" rx="179" ry="142"/><ellipse cx="250" cy="200" rx="143" ry="113"/>
+            <path id="wire"/><path id="beam"/>
+          </svg>
+          <div id="hub"><span id="hubIcon"></span><b id="hubName">工具箱</b><small id="hubInfo">按需调用</small></div>
+        </div>
+        <div class="player"><button id="pause" disabled>暂停</button><button id="next" disabled>下一步</button>
+        <progress value="0" max="1"></progress><span id="counter">待开始</span><button id="skip" disabled>看报告 ↓</button></div>
+      </div>
+      <div class="dialogue"><div class="row"><h2>协作记录</h2><small id="count"></small></div>
+        <div id="conversation" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+  <section class="panel results" id="results" hidden>
+    <div class="row"><h2>质证准备报告</h2><div class="exports"><a data-export="md">Markdown</a><a data-export="html">打印版 HTML</a><a data-export="json">审计 JSON</a></div></div>
+    <div id="assessment"></div><h3>主张核验矩阵</h3><div id="matrix"></div>
+    <div class="columns"><section><h3>支持与质疑</h3><div id="review"></div></section><section><h3>质证问题</h3><div id="questions"></div><h3>待调材料</h3><div id="requests"></div></section></div>
+  </section>
+  <footer id="disclaimer"></footer>
+</div>
+</main>
+<dialog id="drawer"><div class="row"><h2 id="drawerTitle">审计详情</h2><button id="close">关闭 ×</button></div><div id="detail"></div></dialog>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script></body></html>
