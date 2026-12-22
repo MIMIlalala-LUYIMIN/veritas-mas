@@ -2,6 +2,8 @@
 
 Veritas-MAS is a local-first, bilingual workspace for organizing case materials, checking cited records, and preparing questions for human review. It does not decide legal outcomes.
 
+[中文说明](README_ZH.md)
+
 ## Quick start
 
 Python 3.10 or newer is required. The core runtime and fictional walkthrough have no third-party dependencies.
@@ -34,18 +36,23 @@ Provider access is explicit. Enable the local server's provider mode or pass `--
 
 ## How it works
 
-```mermaid
-flowchart LR
-  I[Statements and optional records] --> R1[Route 1 · context and citations]
-  R1 -->|search key from inspected original| R2[Route 2 · scoped second-hop record check]
-  R1 --> A[Symmetric review]
-  R2 --> A
-  A --> H[Human-reviewed evidence report]
-```
+![Two evidence-review routes and role handoffs](docs/assets/workflow-en.svg)
+
+The optional triage gate is disabled by default. When enabled, it may skip detailed limited-information review. Media observations can accompany context review when the optional extensions and a media file are available.
 
 With no dossier, the limited-information path checks numbered transcript passages and states what evidence remains missing. With records, the context reviewer passes observed keys to two separate dossier specialists. Every search, read, calculation, and exact quotation stays bound to one case ID. Neither absence of a record nor a video/audio pattern establishes intent.
 
 The event stream is also an audit trail. Reports export to Markdown, stand-alone printable HTML, or JSON. API credentials are held in memory for one run and are excluded from trace events and reports.
+
+## What the agents discuss
+
+![A fictional clock discrepancy passes through five review roles](docs/assets/debate-en.svg)
+
+In the fictional F02 walkthrough, the first specialist finds an apparent time conflict and hands over the controller identifier. The next specialist finds the clock correction. The symmetric reviewer then distinguishes what that correction supports from what it leaves unresolved. The synthesis keeps the remaining question visible instead of turning one explained discrepancy into a blanket conclusion.
+
+This is a sequential evidence exchange with a single symmetric-review role checking both sides. The dialogue above is an editorial paraphrase of the bundled offline teaching script, not verbatim model output or a benchmark result. Document references `DF02_1` and `DF02_2` point only to the fictional records in `demo_cases.py`.
+
+The four diagrams are original vector illustrations, generated locally by `python -B docs/generate_visuals.py` and covered by this project's MIT License. They contain no real-case media, dataset extracts, identities or external assets. Only the bundled fictional example is used; source evidence remains in its original language in the application.
 
 ## Fictional examples
 

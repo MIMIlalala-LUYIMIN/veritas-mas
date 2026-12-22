@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="754" viewBox="0 0 1200 754" role="img" aria-labelledby="title desc">
+<title id="title">智能体如何接力核查</title><desc id="desc">无卷宗与有卷宗两条路径，最终汇合至对称复核与人工审阅报告。</desc>
+<rect x="0" y="0" width="1200" height="754" rx="0" fill="#f3f7f8" stroke="#f3f7f8"/>
+<text x="44" y="52" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" text-anchor="start">
+<tspan x="44" dy="0">让证据在角色之间接力</tspan>
+</text>
+<text x="44" y="86" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="44" dy="0">当前执行流程 · 路线一工具只检查内部材料</tspan>
+</text>
+<rect x="420" y="112" width="360" height="64" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="600" y="151" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+<tspan x="600" dy="0">陈述＋可选外部卷宗</tspan>
+</text>
+<path d="M420 144 L235 144" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M243 139 L235 144 L243 149" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M235 144 L235 199" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M230 191 L235 199 L240 191" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M780 144 L965 144" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M957 139 L965 144 L957 149" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M965 144 L965 199" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M960 191 L965 199 L970 191" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="208" width="516" height="260" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="640" y="208" width="516" height="260" rx="15" fill="white" stroke="#d5e2e6"/>
+<text x="70" y="245" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" text-anchor="start">
+<tspan x="70" dy="0">路线一 · 无外部卷宗</tspan>
+</text>
+<text x="666" y="245" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" text-anchor="start">
+<tspan x="666" dy="0">路线一＋二 · 有外部卷宗</tspan>
+</text>
+<text x="70" y="286" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="70" dy="0">初筛锚点 → 语境核查</tspan>
+<tspan x="70" dy="38">找原话、核对发言人和片段编号。</tspan>
+<tspan x="70" dy="38">展开上下文，检查引文是否匹配。</tspan>
+<tspan x="70" dy="38">把缺失的独立证据写入待调清单。</tspan>
+</text>
+<text x="666" y="286" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="666" dy="0">语境核查 → 时间与金额 → 跨记录核查</tspan>
+<tspan x="666" dy="38">拆出主张，再检索并调阅原件。</tspan>
+<tspan x="666" dy="38">交出编号，供下一位专家查补充记录。</tspan>
+<tspan x="666" dy="38">逐字核引，并复算时间或金额。</tspan>
+</text>
+<path d="M300 468 L300 495" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M295 487 L300 495 L305 487" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M900 468 L900 495" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M895 487 L900 495 L905 487" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="176" y="504" width="848" height="84" rx="15" fill="#faf2e5" stroke="#d5e2e6"/>
+<text x="600" y="536" fill="#976126" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle">
+<tspan x="600" dy="0">对称复核：支持证据＋质疑证据＋排除过度推断</tspan>
+</text>
+<text x="600" y="566" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle">
+<tspan x="600" dy="0">由同一复核角色审查两侧依据，再交给综合整理。</tspan>
+</text>
+<path d="M600 588 L600 615" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M595 607 L600 615 L605 607" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="176" y="624" width="848" height="62" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="600" y="662" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+<tspan x="600" dy="0">综合整理 → 主张矩阵、质证问题、待调材料 → 人工复核</tspan>
+</text>
+<text x="44" y="722" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start">
+<tspan x="44" dy="0">有音视频时可增加视听观察；门控只适用于有限信息模式，默认关闭。</tspan>
+</text>
+</svg>

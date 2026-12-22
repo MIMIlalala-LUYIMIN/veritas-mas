@@ -4,6 +4,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from xml.etree import ElementTree as ET
 import pytest
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -20,12 +21,36 @@ PATTERNS={
 }
 TOP={".env.example",".gitignore","README.md","README_ZH.md","LICENSE","pyproject.toml","MANIFEST.in"}
 ALLOWED=r"(?:src/veritas_mas/\w+[.]py|tests/(?:test_\w+[.]py|chrome_offline[.]cjs)|web/(?:app[.]js|i18n[.]js|styles[.]css|index[.]html))"
+DIAGRAMS={f"docs/assets/{name}-{language}.svg" for name in ("workflow","debate") for language in ("en","zh")}
+SVG_NAMESPACE="http"+"://www.w3.org/2000/svg"
+
+
+def safe_diagram(content):
+    if "<!" in content:
+        return False
+    try:
+        root=ET.fromstring(content)
+    except ET.ParseError:
+        return False
+    allowed={"svg","title","desc","rect","text","tspan","path"}
+    attributes={"xmlns","width","height","viewBox","role","aria-labelledby","id","x","y","rx",
+                "fill","stroke","font-family","font-size","font-weight","text-anchor","dy","d","stroke-width"}
+    return root.tag=="{"+SVG_NAMESPACE+"}svg" and all(
+        node.tag in {"{"+SVG_NAMESPACE+"}"+tag for tag in allowed}
+        and set(node.attrib)<=attributes
+        and all(not re.search(r"url\s*\(|(?:https?|data|file):",value,re.I) for value in node.attrib.values())
+        for node in root.iter())
 
 
 def flags(name,content):
     bad=[]
-    if name not in TOP and not re.fullmatch(ALLOWED,name):
+    if name not in TOP and name!="docs/generate_visuals.py" and name not in DIAGRAMS and not re.fullmatch(ALLOWED,name):
         bad.append("unexpected file")
+    if name in DIAGRAMS:
+        if not safe_diagram(content):
+            bad.append("unsafe diagram")
+        # The fixed XML namespace identifies SVG syntax; it never loads a URL.
+        content=content.replace('xmlns="'+SVG_NAMESPACE+'"',"")
     if name in {"README.md","README_ZH.md"}:
         content=content.replace("RL"+"TD (Pérez-Rosas et al., ACM ICMI 2015, DOI 10.1145/2818346.2820758)","")
         content=content.replace("RL"+"TD（Pérez-Rosas 等，ACM ICMI 2015，DOI：10.1145/2818346.2820758）","")
@@ -88,3 +113,22 @@ def test_scanner_rejects_cache_and_private_content_in_allowed_source():
                          ("api_"+"key='"+"x"*24+"'", "credential"),
                          ("/"+"nas/secret", "absolute path")]:
         assert label in flags("src/veritas_mas/ingest.py", marker)
+
+@pytest.mark.parametrize('payload',[
+    '<script>alert(1)</script>',
+    '<image href="asset.png"/>',
+    '<foreignObject><p>hidden</p></foreignObject>',
+    '<path d="M0 0" onclick="alert(1)"/>',
+    '<rect fill="url(#hidden)"/>',
+])
+def test_documentation_svg_rejects_active_or_embedded_content(payload):
+    svg='<svg xmlns="'+SVG_NAMESPACE+'">'+payload+'</svg>'
+    assert 'unsafe diagram' in flags('docs/assets/debate-en.svg',svg)
+
+
+def test_documentation_svg_still_scans_sensitive_text():
+    svg='<svg xmlns="'+SVG_NAMESPACE+'"><text>trial_'+'lie_123</text></svg>'
+    assert 'dataset' in flags('docs/assets/debate-en.svg',svg)
+    for name in DIAGRAMS:
+        assert not flags(name,(ROOT/name).read_text(encoding='utf-8'))
+    assert flags('docs/assets/unreviewed.svg','<svg/>')

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title desc">
+<title id="title">F02: challenge, investigate, revise</title><desc id="desc">Editorial paraphrases of the original fictional offline example; no model evaluation or real case data.</desc>
+<rect x="0" y="0" width="1200" height="1010" rx="0" fill="#f3f7f8" stroke="#f3f7f8"/>
+<text x="44" y="52" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" text-anchor="start">
+<tspan x="44" dy="0">How a challenge becomes a checkable question</tspan>
+</text>
+<text x="44" y="87" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="44" dy="0">F02 · Original fictional case · Offline walkthrough · Paraphrased commentary</tspan>
+</text>
+<rect x="44" y="112" width="1112" height="76" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="68" y="143" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start">
+<tspan x="68" dy="0">Statement: locked room B at 19:30; did not return that night.</tspan>
+</text>
+<text x="68" y="172" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="68" dy="0">Two separate claims need different supporting records.</tspan>
+</text>
+<rect x="44" y="214" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="214" width="7" height="112" rx="2" fill="#096f67" stroke="#096f67"/>
+<text x="68" y="251" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">01 · Context review</tspan>
+</text>
+<text x="356" y="251" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">Separate the lock-time claim from the no-return claim.</tspan>
+<tspan x="356" dy="33">Keep T001 / T002 references for later review.</tspan>
+</text>
+<path d="M601 328 L601 348" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 340 L601 348 L606 340" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="352" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="352" width="7" height="112" rx="2" fill="#976126" stroke="#976126"/>
+<text x="68" y="389" fill="#976126" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">02 · Timeline &amp; math</tspan>
+</text>
+<text x="356" y="389" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">DF02_1 shows 20:30:08: why is it about an hour later?</tspan>
+<tspan x="356" dy="33">Pass controller CR-47 and the time difference onward.</tspan>
+</text>
+<path d="M601 466 L601 486" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 478 L601 486 L606 478" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="490" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="490" width="7" height="112" rx="2" fill="#096f67" stroke="#096f67"/>
+<text x="68" y="527" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">03 · Cross-record review</tspan>
+</text>
+<text x="356" y="527" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">Use CR-47 to find DF02_2: the clock was 60 minutes fast.</tspan>
+<tspan x="356" dy="33">Corrected time is 19:30:08; the apparent mismatch is explained.</tspan>
+</text>
+<path d="M601 604 L601 624" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 616 L601 624 L606 616" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="628" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="628" width="7" height="112" rx="2" fill="#976126" stroke="#976126"/>
+<text x="68" y="665" fill="#976126" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">04 · Symmetric review</tspan>
+</text>
+<text x="356" y="665" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">Support: the corrected lock time is consistent with the statement.</tspan>
+<tspan x="356" dy="33">Challenge: this does not establish that there was no later return.</tspan>
+</text>
+<path d="M601 742 L601 762" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 754 L601 762 L606 754" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="766" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="766" width="7" height="112" rx="2" fill="#096f67" stroke="#096f67"/>
+<text x="68" y="803" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">05 · Synthesis</tspan>
+</text>
+<text x="356" y="803" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">Record the time claim as explained by an addendum.</tspan>
+<tspan x="356" dy="33">Leave the no-return claim unresolved; request the spare-key register.</tspan>
+</text>
+<rect x="44" y="919" width="1112" height="53" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="68" y="952" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="600" text-anchor="start">
+<tspan x="68" dy="0">Evidence-led handoffs, then review of both sides. Final decisions remain with a human.</tspan>
+</text>
+</svg>

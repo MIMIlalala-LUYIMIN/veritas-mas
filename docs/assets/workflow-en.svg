@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="754" viewBox="0 0 1200 754" role="img" aria-labelledby="title desc">
+<title id="title">How reviewers share evidence</title><desc id="desc">Two input routes meet at symmetric review and a report for human review.</desc>
+<rect x="0" y="0" width="1200" height="754" rx="0" fill="#f3f7f8" stroke="#f3f7f8"/>
+<text x="44" y="52" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" text-anchor="start">
+<tspan x="44" dy="0">Evidence moves between roles</tspan>
+</text>
+<text x="44" y="86" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="44" dy="0">Current control flow · no dossier is exposed to Route 1 tools</tspan>
+</text>
+<rect x="420" y="112" width="360" height="64" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="600" y="151" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+<tspan x="600" dy="0">Statements + optional dossier</tspan>
+</text>
+<path d="M420 144 L235 144" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M243 139 L235 144 L243 149" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M235 144 L235 199" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M230 191 L235 199 L240 191" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M780 144 L965 144" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M957 139 L965 144 L957 149" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M965 144 L965 199" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M960 191 L965 199 L970 191" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="208" width="516" height="260" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="640" y="208" width="516" height="260" rx="15" fill="white" stroke="#d5e2e6"/>
+<text x="70" y="245" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" text-anchor="start">
+<tspan x="70" dy="0">ROUTE 1 · No dossier</tspan>
+</text>
+<text x="666" y="245" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" text-anchor="start">
+<tspan x="666" dy="0">ROUTES 1 + 2 · Dossier available</tspan>
+</text>
+<text x="70" y="286" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="70" dy="0">Triage → context reviewer</tspan>
+<tspan x="70" dy="38">Find original statements and speakers.</tspan>
+<tspan x="70" dy="38">Check references and surrounding context.</tspan>
+<tspan x="70" dy="38">Record what evidence is still missing.</tspan>
+</text>
+<text x="666" y="286" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="666" dy="0">Context → timeline / math → cross-record</tspan>
+<tspan x="666" dy="38">Separate claims → inspect original records.</tspan>
+<tspan x="666" dy="38">Pass identifiers → find related addenda.</tspan>
+<tspan x="666" dy="38">Verify quotations and calculations.</tspan>
+</text>
+<path d="M300 468 L300 495" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M295 487 L300 495 L305 487" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M900 468 L900 495" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M895 487 L900 495 L905 487" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="176" y="504" width="848" height="84" rx="15" fill="#faf2e5" stroke="#d5e2e6"/>
+<text x="600" y="536" fill="#976126" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="middle">
+<tspan x="600" dy="0">Symmetric review: support + challenge + rejected overclaims</tspan>
+</text>
+<text x="600" y="566" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="middle">
+<tspan x="600" dy="0">One review role checks both sides before synthesis.</tspan>
+</text>
+<path d="M600 588 L600 615" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M595 607 L600 615 L605 607" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="176" y="624" width="848" height="62" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="600" y="662" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+<tspan x="600" dy="0">Synthesis → claim matrix, questions, evidence requests → human review</tspan>
+</text>
+<text x="44" y="722" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" text-anchor="start">
+<tspan x="44" dy="0">Optional media observations join context review. Optional gating applies only to limited information.</tspan>
+</text>
+</svg>

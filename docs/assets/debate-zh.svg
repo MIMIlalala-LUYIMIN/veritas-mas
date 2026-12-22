@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title desc">
+<title id="title">F02：提出质疑、调证、修正解释</title><desc id="desc">原创虚构离线案例的流程转述；不是模型评测，也不含真实案件数据。</desc>
+<rect x="0" y="0" width="1200" height="1010" rx="0" fill="#f3f7f8" stroke="#f3f7f8"/>
+<text x="44" y="52" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" text-anchor="start">
+<tspan x="44" dy="0">一个疑点如何变成可核查的问题</tspan>
+</text>
+<text x="44" y="87" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="44" dy="0">F02 · 原创虚构案例 · 离线教学脚本 · 以下对话为流程转述</tspan>
+</text>
+<rect x="44" y="112" width="1112" height="76" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="68" y="143" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="start">
+<tspan x="68" dy="0">陈述：19:30锁上B室，当晚没有返回。</tspan>
+</text>
+<text x="68" y="172" fill="#52677a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="68" dy="0">锁门时间与是否返回是两条主张，需要分别核查。</tspan>
+</text>
+<rect x="44" y="214" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="214" width="7" height="112" rx="2" fill="#096f67" stroke="#096f67"/>
+<text x="68" y="251" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">01 · 语境核查</tspan>
+</text>
+<text x="356" y="251" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">把锁门时间与当晚未返回拆成两条主张。</tspan>
+<tspan x="356" dy="33">保留T001／T002编号，供后续角色核查。</tspan>
+</text>
+<path d="M601 328 L601 348" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 340 L601 348 L606 340" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="352" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="352" width="7" height="112" rx="2" fill="#976126" stroke="#976126"/>
+<text x="68" y="389" fill="#976126" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">02 · 时间与金额</tspan>
+</text>
+<text x="356" y="389" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">DF02_1记录20:30:08，为何比陈述晚约一小时？</tspan>
+<tspan x="356" dy="33">交出控制器CR-47和时间差，供下一位专家追查。</tspan>
+</text>
+<path d="M601 466 L601 486" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 478 L601 486 L606 478" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="490" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="490" width="7" height="112" rx="2" fill="#096f67" stroke="#096f67"/>
+<text x="68" y="527" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">03 · 跨记录核查</tspan>
+</text>
+<text x="356" y="527" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">按CR-47找到DF02_2：设备时钟快60分钟。</tspan>
+<tspan x="356" dy="33">校正后为19:30:08，原先的时间冲突得到解释。</tspan>
+</text>
+<path d="M601 604 L601 624" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 616 L601 624 L606 616" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="628" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="628" width="7" height="112" rx="2" fill="#976126" stroke="#976126"/>
+<text x="68" y="665" fill="#976126" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">04 · 对称复核</tspan>
+</text>
+<text x="356" y="665" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">支持：校正后的锁门时间与陈述精度一致。</tspan>
+<tspan x="356" dy="33">质疑：这仍不能独立证实当晚没有返回。</tspan>
+</text>
+<path d="M601 742 L601 762" fill="none" stroke="#096f67" stroke-width="2"/>
+<path d="M596 754 L601 762 L606 754" fill="none" stroke="#096f67" stroke-width="2"/>
+<rect x="44" y="766" width="1112" height="112" rx="15" fill="white" stroke="#d5e2e6"/>
+<rect x="44" y="766" width="7" height="112" rx="2" fill="#096f67" stroke="#096f67"/>
+<text x="68" y="803" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" text-anchor="start">
+<tspan x="68" dy="0">05 · 综合整理</tspan>
+</text>
+<text x="356" y="803" fill="#1d304a" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" text-anchor="start">
+<tspan x="356" dy="0">把时间主张记为“补充记录已解释”。</tspan>
+<tspan x="356" dy="33">未返回主张仍待核查；请求当晚备用钥匙领用登记。</tspan>
+</text>
+<rect x="44" y="919" width="1112" height="53" rx="15" fill="#e6f3ee" stroke="#d5e2e6"/>
+<text x="68" y="952" fill="#096f67" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="600" text-anchor="start">
+<tspan x="68" dy="0">依据证据交接，再审查支持与质疑两侧；最终判断交由专业人员复核。</tspan>
+</text>
+</svg>
