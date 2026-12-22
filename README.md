@@ -4,6 +4,8 @@ Veritas-MAS is a local-first, bilingual workspace for organizing case materials,
 
 [中文说明](README_ZH.md)
 
+> Research background: the preceding research workflows were run on real courtroom materials. To respect dataset licensing and privacy requirements, this public release uses original fictional cases to simulate and explain the review process. The bundled walkthrough is not a replay of those real cases.
+
 ## Quick start
 
 Python 3.10 or newer is required. The core runtime and fictional walkthrough have no third-party dependencies.
@@ -56,6 +58,8 @@ The four diagrams are original vector illustrations, generated locally by `pytho
 
 ## Fictional examples
 
+The fictional examples make the research workflow available for a shareable, offline demonstration. They illustrate claim decomposition, tool use, evidence handoffs, symmetric review and report preparation without redistributing restricted source materials. Reused case identifiers do not mean that the public examples reproduce the earlier research cases.
+
 All bundled cases are original teaching scenarios with invented organizations, people, and records:
 
 - F02: a door controller clock and a later maintenance note.
@@ -67,7 +71,9 @@ The guided walkthrough is fixture-specific. Edited or uploaded input runs in off
 
 ## Academic context
 
-The related research literature includes RLTD (Pérez-Rosas et al., ACM ICMI 2015, DOI 10.1145/2818346.2820758). The dataset is not included. Researchers must obtain it independently from its authors and follow the original access and use terms.
+The preceding research workflows were run on real courtroom materials, including RLTD (Pérez-Rosas et al., ACM ICMI 2015, DOI 10.1145/2818346.2820758). Dataset licensing and privacy requirements mean that the public repository excludes the original recordings, transcripts, derived face crops, acoustic material and other restricted case content. Researchers must obtain the dataset independently from its authors and follow the original access and use terms.
+
+The public platform's fictional walkthrough simulates the review process with new teaching materials. Its scripted dialogue and offline scores are separate from the earlier real-data experiments: they are not reported model predictions or evidence that this integrated release has completed an end-to-end evaluation on real cases.
 
 ## Boundaries
 
